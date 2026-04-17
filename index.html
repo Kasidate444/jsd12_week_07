@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <h1 id="jsdTag">JSD12<span style="display: none">JavaScript</span></h1>
+    <button id="changeName" onclick="changeName()">กดเรยยยยยย</button>
+
+    <script>
+      function changeName() {
+        const text = document.getElementById("jsdTag");
+        text.addEventListener("click");
+      }
+
+      console.dir(document.getElementById("jsdTag"));
+      //   const text = document.getElementById("jsdTag");
+
+      //   text.innerText = "Johnny";
+      //   text.style.color = "pink";
+      //   text.style.backgroundColor = "green";
+
+      //   document.getElementById("jsdTag").innerHTML = "Kasidate";
+      //   document.getElementById("jsdTag").style.color = "pink";
+      //   document.getElementById("jsdTag").style.backgroundColor = "green";
+    </script>
+  </body>
+</html>

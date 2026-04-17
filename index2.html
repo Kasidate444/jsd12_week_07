@@ -1,0 +1,62 @@
+<!-- <!doctype html>
+<html>
+  <body>
+    <h1 id="count-display">0</h1>
+
+    <button id="add-btn">Add 1</button>
+    <button id="reset-btn">Reset</button>
+
+    <script>
+      // Initialize the number
+      let count = 0;
+
+      // Select the HTML elements
+      const display = document.getElementById("count-display");
+      const addBtn = document.getElementById("add-btn");
+      const resetBtn = document.getElementById("reset-btn");
+
+      // Add 1 Logic
+      addBtn.onclick = function () {
+        count = count + 1;
+        display.innerText = count;
+      };
+
+      // Reset Logic
+      resetBtn.onclick = function () {
+        count = 0;
+        display.innerText = count;
+      };
+    </script>
+  </body>
+</html> -->
+
+<!doctype html>
+<html>
+  <body>
+    <h1 id="count-display">0</h1>
+
+    <button id="inc-btn">Increase</button>
+    <button id="reset-btn">Reset</button>
+
+    <script>
+      // 1. Storage: The "State" of our counter
+      let count = 0;
+
+      // 2. Selectors: Grab the elements from the DOM
+      const display = document.getElementById("count-display");
+      const incBtn = document.getElementById("inc-btn");
+      const resetBtn = document.getElementById("reset-btn");
+
+      // 3. Listeners: The modern way to handle clicks
+      incBtn.addEventListener("click", function () {
+        count++;
+        display.innerText = count;
+      });
+
+      resetBtn.addEventListener("click", function () {
+        count = 0;
+        display.innerText = count;
+      });
+    </script>
+  </body>
+</html>
